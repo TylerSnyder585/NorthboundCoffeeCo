@@ -1,0 +1,166 @@
+{
+    "$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+    "version": 3,
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "color": "#ffede0",
+                    "name": "Cream",
+                    "slug": "base"
+                },
+                {
+                    "color": "#252526",
+                    "name": "Charcoal",
+                    "slug": "contrast"
+                },
+                {
+                    "color": "#45322b",
+                    "name": "Espresso",
+                    "slug": "accent-1"
+                },
+                {
+                    "color": "#FF694A",
+                    "name": "Terracotta",
+                    "slug": "accent-2"
+                },
+                {
+                    "color": "#dfa081",
+                    "name": "Peachy",
+                    "slug": "accent-3"
+                }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "fontFamily": "'Bebas Neue', serif",
+                    "name": "Heading",
+                    "slug": "heading"
+                },
+                {
+                    "fontFamily": "'Varela Round', sans-serif",
+                    "name": "Body",
+                    "slug": "body"
+                },
+                {
+                    "fontFamily": "'Bagel Fat One', serif",
+                    "name": "Display",
+                    "slug": "display"
+                },
+                {
+                    "name": "Bebas Neue",
+                    "slug": "bebas-neue",
+                    "fontFamily": "\"Bebas Neue\", sans-serif",
+                    "fontFace": [
+                        {
+                            "src": [
+                                "file:./assets/fonts/bebas-neue/bebas-neue-400-normal.woff2"
+                            ],
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "fontFamily": "\"Bebas Neue\""
+                        }
+                    ]
+                },
+                {
+                    "name": "Varela Round",
+                    "slug": "varela-round",
+                    "fontFamily": "\"Varela Round\", sans-serif",
+                    "fontFace": [
+                        {
+                            "src": [
+                                "file:./assets/fonts/varela-round/varela-round-400-normal.woff2"
+                            ],
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "fontFamily": "\"Varela Round\""
+                        }
+                    ]
+                },
+                {
+                    "name": "Bagel Fat One",
+                    "slug": "bagel-fat-one",
+                    "fontFamily": "\"Bagel Fat One\", system-ui",
+                    "fontFace": [
+                        {
+                            "src": [
+                                "file:./assets/fonts/bagel-fat-one/bagel-fat-one-400-normal.woff2"
+                            ],
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "fontFamily": "\"Bagel Fat One\""
+                        }
+                    ]
+                }
+            ],
+            "fontSizes": [
+                {
+                    "fluid": false,
+                    "name": "Small",
+                    "size": "0.875rem",
+                    "slug": "small"
+                },
+                {
+                    "fluid": {
+                        "max": "1.125rem",
+                        "min": "1rem"
+                    },
+                    "name": "Medium",
+                    "size": "1rem",
+                    "slug": "medium"
+                },
+                {
+                    "fluid": {
+                        "max": "1.375rem",
+                        "min": "1.125rem"
+                    },
+                    "name": "Large",
+                    "size": "1.38rem",
+                    "slug": "large"
+                },
+                {
+                    "fluid": {
+                        "max": "2rem",
+                        "min": "1.75rem"
+                    },
+                    "name": "Extra Large",
+                    "size": "1.75rem",
+                    "slug": "x-large"
+                }
+            ]
+        }
+    },
+    "styles": {
+        "blocks": {
+            "core/button": {
+                "border": {
+                    "radius": "4px"
+                },
+                "color": {
+                    "background": "var(--wp--preset--color--contrast)",
+                    "text": "var(--wp--preset--color--accent-2)"
+                }
+            }
+        },
+        "color": {
+            "background": "var(--wp--preset--color--base)",
+            "text": "var(--wp--preset--color--contrast)"
+        },
+        "elements": {
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--heading)"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--accent-3)"
+                }
+            }
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--body)"
+        }
+    }
+}
