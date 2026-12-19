@@ -1,8 +1,8 @@
 NorthBound Coffee Co. Launch Checklist
 Live Website
-Status: PASS
 
 Visitor Checklist
+
 PASS: Website loads on the class hosting server.
 PASS: Navigation links work correctly.
 PASS: Homepage images display correctly.
@@ -35,6 +35,7 @@ FIXED: PHP upload limit increased.
 PASS: Import completed successfully.
 FIXED: REST API JavaScript path updated.
 HTTPS Plan
+
 For a real production website, I would install an SSL/TLS certificate, enable HTTPS, update internal URLs, configure HTTP-to-HTTPS redirects, and check for mixed-content errors.
 
 The class server requires HTTP, so HTTPS was excluded from this launch.
