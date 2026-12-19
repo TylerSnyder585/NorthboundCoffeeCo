@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #ffede0;
+    color: #252526;
+}
+
+header {
+    background: #45322b;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+#filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    padding: 1rem;
+}
+
+#filters button {
+    background: #252526;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+#filters button:hover,
+#filters button.active {
+    background: #FF694A;
+}
+
+#menu {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,.2);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.price {
+    font-weight: bold;
+    color: #45322b;
+}
+
+.dietary {
+    color: #252526;
+    font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+    #menu {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.search-bar {
+    padding: 1rem;
+    text-align: center;
+}
+
+.search-bar input {
+    width: 100%;
+    max-width: 400px;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
