@@ -33,6 +33,7 @@ Displaying menu items and images
 Filtering items by category
 Searching menu items
 Displaying prices and dietary information
+
 Installation
 Install WordPress.
 Install the Twenty Twenty-Five parent theme.
@@ -44,6 +45,7 @@ Create menu items and assign menu categories.
 Add prices and other custom field information.
 Upload the REST API application to the WordPress installation directory.
 Update the API URL in app.js to match the WordPress installation.
+
 Live Website
 http://btcsoftware.pro/tsnyder7/WordPress2026/wordpress/
 
@@ -51,6 +53,10 @@ Project Documentation
 migration-log.md
 launch-checklist.md
 Author
+
+NOTE: To see additional commit history, check out
+https://github.com/TylerSnyder585/Snyder-NorthBound-core and
+https://github.com/TylerSnyder585/Snyder-NorthBound-theme 
 
 Created for CMS 2 at Blackhawk Technical College.
 -Tyler Snyder
